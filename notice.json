@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "maxVersion": "1.0.0",
+  "title": "We are not continuing this old version",
+  "message": "Please download the updated version to continue.",
+  "downloadUrl": "https://github.com/mrhaqueac/Lilbuz/releases/latest"
+}
