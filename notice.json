@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "maxVersion": "1.0.0",
-  "title": "We are not continuing this old version",
-  "message": "Please download the updated version to continue.",
+  "title": "A more powerful Lilbuz is here",
+  "message": "We've rebuilt Lilbuz with big performance gains and new features. Download the latest version to keep building.",
   "downloadUrl": "https://www.lilbuz.ai"
 }
